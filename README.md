@@ -2,7 +2,7 @@
 
 Working code first: `npm run demo` embeds a seller asset and a buyer update, retrieves the records relevant to one order, then writes a concise handoff from that evidence.
 
-I built this the way I would keep it in a solo SaaS: one process, one in-memory index, and two AI calls that are easy to replace independently. Infrai supplies both calls through an OpenAI-compatible `baseURL`, so a single `INFRAI_API_KEY` covers the embedding and completion steps. One key and one bill for every capability, reachable from any language with a plain REST call and no SDK.
+I built this the way I would keep it in a solo SaaS: one process, one in-memory index, and two AI calls that are easy to replace independently. Infrai supplies both calls through an OpenAI-compatible `baseURL`, so a single `INFRAI_API_KEY` covers the embedding and completion steps.
 
 ## Run the handoff
 
